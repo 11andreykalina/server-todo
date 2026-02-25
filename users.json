@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1771744813021,
+    "email": "test@example.com",
+    "password": "$2b$10$.QZ1WmVVT.MK26Q/7Onr9uqFsyXoRDo6Ot8PKRxoMCKANW5TjdKuS",
+    "age": 25,
+    "createdAt": "2026-02-22T07:20:13.022Z"
+  },
+  {
+    "id": 1771937955331,
+    "email": "test@mail.com",
+    "password": "$2a$10$6qyIoQMh/qk7GU8kX6FVPOmd9drRCg9FfgD0vxT0uiu7WOw5i4H9O",
+    "age": 25,
+    "createdAt": "2026-02-24T12:59:15.331Z"
+  }
+]
